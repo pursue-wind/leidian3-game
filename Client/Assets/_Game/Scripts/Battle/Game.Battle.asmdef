@@ -1,0 +1,6 @@
+{
+  "name": "Game.Battle",
+  "rootNamespace": "Leidian.Battle",
+  "references": ["Game.Core", "Game.Config", "Game.Numeric", "Game.Effects", "Game.Meta", "Game.Platform"],
+  "autoReferenced": true
+}

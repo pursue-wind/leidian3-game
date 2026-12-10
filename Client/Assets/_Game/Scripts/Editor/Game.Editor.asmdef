@@ -1,0 +1,7 @@
+{
+  "name": "Game.Editor",
+  "rootNamespace": "Leidian.Editor",
+  "references": ["Game.Core", "Game.Config", "Game.Numeric", "Game.Effects", "Game.Meta", "Game.Battle", "Game.UI", "Game.Platform", "UnityEngine.UI"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

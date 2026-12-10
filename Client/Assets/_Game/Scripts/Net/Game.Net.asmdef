@@ -1,0 +1,6 @@
+{
+  "name": "Game.Net",
+  "rootNamespace": "Leidian.Net",
+  "references": ["Game.Core", "Game.Config"],
+  "autoReferenced": true
+}

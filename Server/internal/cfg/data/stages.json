@@ -1,0 +1,16 @@
+{
+  "mainlineCount": 100,
+  "bossInterval": 10,
+  "sampleStages": [
+    { "id": 1, "type": "Mainline", "name": "第1关：大气层边缘", "recommendedPower": 100, "waveCount": 3, "bossId": "boss_01_vanguard", "armorK": 50, "rewardGold": 150, "exclusivePowerId": 0 },
+    { "id": 10, "type": "Mainline", "name": "第10关：轨道哨站", "recommendedPower": 420, "waveCount": 4, "bossId": "boss_01_vanguard", "armorK": 80, "rewardGold": 600, "exclusivePowerId": 5003 },
+    { "id": 20, "type": "Mainline", "name": "第20关：电磁云层", "recommendedPower": 1200, "waveCount": 4, "bossId": "boss_02_stormcore", "armorK": 120, "rewardGold": 1500, "exclusivePowerId": 5004 }
+  ],
+  "dungeons": [
+    { "id": 1001, "code": "lightning_storm", "name": "闪电风暴", "unlockLevel": 20, "recommendedPower": 1500, "bossId": "dungeon_boss_storm", "exclusivePowerId": 5024, "mechanic": "PeriodicLightningZones" },
+    { "id": 1002, "code": "asteroid_belt", "name": "陨石带", "unlockLevel": 40, "recommendedPower": 4500, "bossId": "dungeon_boss_meteor", "exclusivePowerId": 5022, "mechanic": "DestructibleAsteroids" },
+    { "id": 1003, "code": "hive", "name": "巨蠹蜂巢", "unlockLevel": 60, "recommendedPower": 12000, "bossId": "dungeon_boss_queen", "exclusivePowerId": 5011, "mechanic": "SwarmSpawners" },
+    { "id": 1004, "code": "death_star", "name": "死星", "unlockLevel": 80, "recommendedPower": 30000, "bossId": "dungeon_boss_deathstar", "exclusivePowerId": 5025, "mechanic": "SweepingSuperLaser" },
+    { "id": 1005, "code": "black_hole", "name": "黑洞表面", "unlockLevel": 100, "recommendedPower": 75000, "bossId": "dungeon_boss_singularity", "exclusivePowerId": 5026, "mechanic": "GravityWellPull" }
+  ]
+}

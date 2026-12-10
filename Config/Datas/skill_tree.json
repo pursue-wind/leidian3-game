@@ -1,0 +1,35 @@
+[
+  { "id": "surv_1_hp", "branch": "Survival", "tier": 1, "name": "生命强化", "maxRank": 5, "perRankVal": 0.10, "stat": "HP", "modKind": "Inc", "prereq": "" },
+  { "id": "surv_1_shield", "branch": "Survival", "tier": 1, "name": "护盾充能", "maxRank": 5, "perRankVal": 0.10, "stat": "ShieldMax", "modKind": "Inc", "prereq": "" },
+  { "id": "surv_2_steel", "branch": "Survival", "tier": 2, "name": "钢铁之躯", "maxRank": 5, "perRankVal": 0.02, "stat": "Armor", "modKind": "Inc", "prereq": "surv_1_hp" },
+  { "id": "surv_2_repair", "branch": "Survival", "tier": 2, "name": "紧急修复", "maxRank": 1, "perRankVal": 0.01, "stat": "Special", "modKind": "Flat", "prereq": "surv_1_shield" },
+  { "id": "surv_3_resonance", "branch": "Survival", "tier": 3, "name": "护盾共鸣", "maxRank": 1, "perRankVal": 0.05, "stat": "Special", "modKind": "Flat", "prereq": "surv_2_repair" },
+  { "id": "surv_3_undying", "branch": "Survival", "tier": 3, "name": "不屈意志", "maxRank": 1, "perRankVal": 0.10, "stat": "Special", "modKind": "Flat", "prereq": "surv_2_steel" },
+  { "id": "surv_4_nirvana", "branch": "Survival", "tier": 4, "name": "涅槃重生", "maxRank": 1, "perRankVal": 0.50, "stat": "Special", "modKind": "Flat", "prereq": "surv_3_undying" },
+
+  { "id": "mob_1_agile", "branch": "Mobility", "tier": 1, "name": "灵活机动", "maxRank": 5, "perRankVal": 0.02, "stat": "MoveSpeed", "modKind": "Inc", "prereq": "" },
+  { "id": "mob_1_super", "branch": "Mobility", "tier": 1, "name": "超机动", "maxRank": 5, "perRankVal": 0.02, "stat": "ManeuverSpeed", "modKind": "Inc", "prereq": "" },
+  { "id": "mob_2_decoy", "branch": "Mobility", "tier": 2, "name": "全息诱饵", "maxRank": 3, "perRankVal": 1.0, "stat": "Special", "modKind": "Flat", "prereq": "mob_1_agile" },
+  { "id": "mob_2_charge", "branch": "Mobility", "tier": 2, "name": "机动充能", "maxRank": 3, "perRankVal": 0.05, "stat": "Special", "modKind": "Flat", "prereq": "mob_1_super" },
+  { "id": "mob_3_quantum", "branch": "Mobility", "tier": 3, "name": "量子跃迁", "maxRank": 1, "perRankVal": 2.0, "stat": "Special", "modKind": "Flat", "prereq": "mob_2_decoy" },
+  { "id": "mob_3_overload", "branch": "Mobility", "tier": 3, "name": "超载引擎", "maxRank": 1, "perRankVal": 0.15, "stat": "ManeuverSpeed", "modKind": "Inc", "prereq": "mob_2_charge" },
+  { "id": "mob_4_rift", "branch": "Mobility", "tier": 4, "name": "时空穿梭", "maxRank": 1, "perRankVal": 2.0, "stat": "Special", "modKind": "Flat", "prereq": "mob_3_quantum" },
+
+  { "id": "atk_1_crit", "branch": "Attack", "tier": 1, "name": "精准打击", "maxRank": 5, "perRankVal": 0.02, "stat": "CritRate", "modKind": "Flat", "prereq": "" },
+  { "id": "atk_1_weak", "branch": "Attack", "tier": 1, "name": "弱点洞悉", "maxRank": 5, "perRankVal": 0.04, "stat": "CritDmg", "modKind": "Flat", "prereq": "" },
+  { "id": "atk_2_break", "branch": "Attack", "tier": 2, "name": "战损专家", "maxRank": 5, "perRankVal": 0.04, "stat": "BreakDmg", "modKind": "Flat", "prereq": "atk_1_crit" },
+  { "id": "atk_2_air", "branch": "Attack", "tier": 2, "name": "空战专家", "maxRank": 5, "perRankVal": 0.05, "stat": "SuppressDmg", "modKind": "Inc", "prereq": "atk_1_weak" },
+  { "id": "atk_3_combo", "branch": "Attack", "tier": 3, "name": "致命连击", "maxRank": 1, "perRankVal": 0.02, "stat": "Special", "modKind": "Flat", "prereq": "atk_2_break" },
+  { "id": "atk_3_pierce", "branch": "Attack", "tier": 3, "name": "破甲弹幕", "maxRank": 5, "perRankVal": 0.04, "stat": "ArmorPen", "modKind": "Flat", "prereq": "atk_2_air" },
+  { "id": "atk_4_execute", "branch": "Attack", "tier": 4, "name": "湮灭裁决", "maxRank": 1, "perRankVal": 0.15, "stat": "Special", "modKind": "Flat", "prereq": "atk_3_combo" },
+
+  { "id": "ele_1_affinity", "branch": "Element", "tier": 1, "name": "元素亲和", "maxRank": 5, "perRankVal": 0.02, "stat": "AllElementDmg", "modKind": "Inc", "prereq": "" },
+  { "id": "ele_1_harmony", "branch": "Element", "tier": 1, "name": "能量调和", "maxRank": 5, "perRankVal": 0.02, "stat": "AllElementRes", "modKind": "Flat", "prereq": "" },
+  { "id": "ele_2_fire", "branch": "Element", "tier": 2, "name": "火焰专精", "maxRank": 5, "perRankVal": 0.04, "stat": "DmgFire", "modKind": "Inc", "prereq": "ele_1_affinity" },
+  { "id": "ele_2_ice", "branch": "Element", "tier": 2, "name": "冰霜专精", "maxRank": 5, "perRankVal": 0.04, "stat": "DmgIce", "modKind": "Inc", "prereq": "ele_1_affinity" },
+  { "id": "ele_2_lightning", "branch": "Element", "tier": 2, "name": "闪电专精", "maxRank": 5, "perRankVal": 0.04, "stat": "DmgLightning", "modKind": "Inc", "prereq": "ele_1_affinity" },
+  { "id": "ele_2_ray", "branch": "Element", "tier": 2, "name": "射线专精", "maxRank": 5, "perRankVal": 0.04, "stat": "DmgRay", "modKind": "Inc", "prereq": "ele_1_affinity" },
+  { "id": "ele_3_chain", "branch": "Element", "tier": 3, "name": "链式反应", "maxRank": 1, "perRankVal": 0.80, "stat": "Special", "modKind": "Flat", "prereq": "ele_2_lightning" },
+  { "id": "ele_3_sync", "branch": "Element", "tier": 3, "name": "同频协调器", "maxRank": 1, "perRankVal": 0.01, "stat": "Special", "modKind": "Flat", "prereq": "ele_2_ray" },
+  { "id": "ele_4_annihilate", "branch": "Element", "tier": 4, "name": "元素湮灭", "maxRank": 1, "perRankVal": 0.05, "stat": "Special", "modKind": "Flat", "prereq": "ele_3_chain" }
+]

@@ -1,0 +1,6 @@
+{
+  "name": "Game.UI",
+  "rootNamespace": "Leidian.UI",
+  "references": ["Game.Core", "Game.Config", "Game.Numeric", "Game.Effects", "Game.Meta", "Game.Net", "Game.Platform", "Game.Battle", "UnityEngine.UI"],
+  "autoReferenced": true
+}

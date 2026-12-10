@@ -1,0 +1,17 @@
+{
+  "archetypes": [
+    { "id": "gatling", "name": "加特林", "fireRate": 10.0, "damageCoef": 0.45, "bulletSpeed": 22.0, "spreadDeg": 4.0 },
+    { "id": "rail_em", "name": "电磁弹", "fireRate": 4.5, "damageCoef": 1.00, "bulletSpeed": 26.0, "spreadDeg": 1.5 },
+    { "id": "rocket", "name": "火箭弹", "fireRate": 1.6, "damageCoef": 2.60, "bulletSpeed": 15.0, "spreadDeg": 0.5 }
+  ],
+  "emitters": [
+    { "id": "tesla_coil", "name": "特斯拉线圈", "element": "Lightning", "pierce": true, "decayPerPierce": 0.0, "aoeRadius": 0.0, "desc": "穿透闪电" },
+    { "id": "faraday_cage", "name": "法拉第笼", "element": "Lightning", "pierce": false, "decayPerPierce": 0.0, "aoeRadius": 1.8, "desc": "球状闪电" },
+    { "id": "flamethrower", "name": "火焰喷射器", "element": "Fire", "pierce": true, "decayPerPierce": 0.0, "aoeRadius": 1.2, "desc": "持续喷火焚烧" },
+    { "id": "rotary_detonation", "name": "旋转爆震", "element": "Fire", "pierce": false, "decayPerPierce": 0.0, "aoeRadius": 2.4, "desc": "命中爆炸火焰弹" },
+    { "id": "superconduct_overload", "name": "超导过载", "element": "Ice", "pierce": true, "decayPerPierce": 0.0, "aoeRadius": 1.4, "desc": "冻气，冻结时额外增伤" },
+    { "id": "nitrogen_compress", "name": "氮气压缩", "element": "Ice", "pierce": false, "decayPerPierce": 0.0, "aoeRadius": 1.0, "desc": "减速并概率冻结" },
+    { "id": "overload_resonator", "name": "过载谐振腔", "element": "Ray", "pierce": true, "decayPerPierce": 0.0, "aoeRadius": 0.4, "desc": "持续激光，射线+火焰双伤" },
+    { "id": "pulse_coordinator", "name": "脉冲协调器", "element": "Ray", "pierce": true, "decayPerPierce": 0.5, "aoeRadius": 0.0, "desc": "穿透脉冲射线，每次穿透伤害减半" }
+  ]
+}

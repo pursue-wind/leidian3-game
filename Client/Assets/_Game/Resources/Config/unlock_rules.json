@@ -1,0 +1,18 @@
+[
+  { "id": "skill_dash", "name": "加速冲刺", "category": "Skill", "unlockLevel": 5 },
+  { "id": "sys_enhance", "name": "装备强化", "category": "System", "unlockLevel": 10 },
+  { "id": "skill_drone", "name": "浮游炮攻击", "category": "Skill", "unlockLevel": 15 },
+  { "id": "sys_decompose", "name": "装备分解", "category": "System", "unlockLevel": 20 },
+  { "id": "dungeon_lightning_storm", "name": "副本：闪电风暴", "category": "Dungeon", "unlockLevel": 20 },
+  { "id": "skill_ultimate", "name": "终极技能", "category": "Skill", "unlockLevel": 25 },
+  { "id": "sys_reforge", "name": "性能提升", "category": "System", "unlockLevel": 30 },
+  { "id": "sys_power_copy", "name": "威能复刻", "category": "System", "unlockLevel": 40 },
+  { "id": "dungeon_asteroid_belt", "name": "副本：陨石带", "category": "Dungeon", "unlockLevel": 40 },
+  { "id": "sys_craft", "name": "装备合成", "category": "System", "unlockLevel": 50 },
+  { "id": "sys_illegal_mod", "name": "非法改装", "category": "System", "unlockLevel": 60 },
+  { "id": "dungeon_hive", "name": "副本：巨蠹蜂巢", "category": "Dungeon", "unlockLevel": 60 },
+  { "id": "sys_develop", "name": "装备开发", "category": "System", "unlockLevel": 70 },
+  { "id": "sys_endless", "name": "无尽模式", "category": "System", "unlockLevel": 80 },
+  { "id": "dungeon_death_star", "name": "副本：死星", "category": "Dungeon", "unlockLevel": 80 },
+  { "id": "dungeon_black_hole", "name": "副本：黑洞表面", "category": "Dungeon", "unlockLevel": 100 }
+]

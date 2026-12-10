@@ -1,0 +1,6 @@
+{
+  "name": "Game.Numeric",
+  "rootNamespace": "Leidian.Numeric",
+  "references": ["Game.Core", "Game.Config"],
+  "autoReferenced": true
+}

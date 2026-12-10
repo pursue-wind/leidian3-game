@@ -1,0 +1,7 @@
+{
+  "name": "Game.Tests.EditMode",
+  "rootNamespace": "Leidian.Tests.EditMode",
+  "references": ["Game.Core", "Game.Config", "Game.Numeric", "Game.Effects", "Game.Meta"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

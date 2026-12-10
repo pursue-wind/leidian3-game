@@ -1,0 +1,43 @@
+name: Leidian3 CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  config-and-simulation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate & Export Configs
+        run: python Config/gen.py --validate
+      - name: Check Assembly Layering (F0.2)
+        run: python Tools/check_asmdef.py
+      - name: Run 100-Stage Difficulty Simulation (F3.6)
+        run: python Tools/simulate_100_stages.py
+      - name: Run Release Readiness & MD5 Sync Audit (M10)
+        run: python Tools/check_release_readiness.py
+
+  csharp-core-tests:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run Full Local C# & Config Verification
+        shell: pwsh
+        run: pwsh -File Tools/verify_all.ps1
+
+  go-server-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Run Go Tests with Race Detector
+        working-directory: Server
+        run: go test ./... -race -cover

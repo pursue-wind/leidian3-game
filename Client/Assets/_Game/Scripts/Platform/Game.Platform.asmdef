@@ -1,0 +1,6 @@
+{
+  "name": "Game.Platform",
+  "rootNamespace": "Leidian.Platform",
+  "references": ["Game.Core"],
+  "autoReferenced": true
+}

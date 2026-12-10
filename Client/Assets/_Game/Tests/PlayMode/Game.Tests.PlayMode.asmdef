@@ -1,0 +1,6 @@
+{
+  "name": "Game.Tests.PlayMode",
+  "rootNamespace": "Leidian.Tests.PlayMode",
+  "references": ["Game.Core", "Game.Config", "Game.Numeric", "Game.Effects", "Game.Meta", "Game.Battle", "Game.Platform", "Game.UI", "UnityEngine.UI"],
+  "optionalUnityReferences": ["TestAssemblies"]
+}

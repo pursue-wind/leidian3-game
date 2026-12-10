@@ -1,0 +1,23 @@
+# Unity / Tuanjie
+Client/[Ll]ibrary/
+Client/[Tt]emp/
+Client/[Oo]bj/
+Client/[Bb]uild/
+Client/[Bb]uilds/
+Client/[Ll]ogs/
+Client/[Uu]ser[Ss]ettings/
+Client/.vs/
+Client/*.csproj
+Client/*.sln
+Client/*.userprefs
+Client/Assets/WX-WASM-SDK-V2/minigame/
+
+# Go / Server
+Server/bin/
+Server/*.exe
+Server/.env
+
+# Build artifacts
+Build/
+*.tmp
+__pycache__/

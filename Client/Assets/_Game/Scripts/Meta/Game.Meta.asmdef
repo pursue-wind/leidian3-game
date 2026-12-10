@@ -1,0 +1,6 @@
+{
+  "name": "Game.Meta",
+  "rootNamespace": "Leidian.Meta",
+  "references": ["Game.Core", "Game.Config", "Game.Numeric", "Game.Effects"],
+  "autoReferenced": true
+}
